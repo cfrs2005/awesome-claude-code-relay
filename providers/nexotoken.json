@@ -1,0 +1,21 @@
+{
+  "id": "nexotoken",
+  "name": "NexoToken",
+  "type": "commercial",
+  "family": "claude",
+  "website": "https://www.nexotoken.net/",
+  "api_base": "https://www.nexotoken.net",
+  "models_claimed": [
+    "claude-opus-5-5"
+  ],
+  "payment": [],
+  "price_note": "公开模型与分组计费参数：https://www.nexotoken.net/api/pricing；按量与会员口径分别核对。",
+  "notes": "运营方自荐；MQ标准模式检测未通过，当前条目未验证，草稿暂不请求合并。",
+  "added_at": "2026-12-04",
+  "verification": {
+    "status": "unverified",
+    "last_verified_at": null,
+    "engine_version": null,
+    "report_url": null
+  }
+}
