@@ -1,0 +1,31 @@
+{
+  "id": "huanvel",
+  "name": "huanvel",
+  "type": "commercial",
+  "family": "claude",
+  "website": "https://huanvel.com",
+  "api_base": "https://api.huanvel.com",
+  "models_claimed": [
+    "claude-opus-5-5",
+    "claude-fable-5-2",
+    "claude-sonnet-5-5",
+    "claude-haiku-5-5",
+    "gpt-6-astra",
+    "gpt-6-sol",
+    "gemini-4-neon",
+    "grok-4.7"
+  ],
+  "payment": [
+    "alipay",
+    "wechat"
+  ],
+  "price_note": "按量余额 Grok 0.1x、GPT/Codex 0.2x/0.15x、Gemini 4 0.5x/0.4x、Claude 0.7x/0.6x（缓存读 0.1x）；全系 ¥10/2天体验卡；免押金拼车 Gemini ¥35/7天·¥90/30天起，Codex ¥50/7天起，Claude ¥110/7天起",
+  "notes": "支持 Anthropic（https://api.huanvel.com）与 OpenAI 兼容（https://api.huanvel.com/v1）双协议，已上线 Folkbench（https://folkbench.com/services/huanvel）、TokenPrice（https://tokenprice.cc/llm-gateway/huanvel-com）与 API Rank（9.34 分）；提供免费跨平台客户端 VelCode（macOS Apple Silicon/Intel、Windows、Android，内置三大 CLI，https://huanvel.com/download/）；正常使用不留存对话、支持按剩余天数退款与自助开票。",
+  "added_at": "2026-11-22",
+  "verification": {
+    "status": "unverified",
+    "last_verified_at": null,
+    "engine_version": null,
+    "report_url": null
+  }
+}
