@@ -1,0 +1,26 @@
+{
+  "id": "lwylink",
+  "name": "LwyLink",
+  "type": "commercial",
+  "family": "claude",
+  "website": "https://lwylink.xyz",
+  "api_base": "https://api.lwylink.xyz",
+  "models_claimed": [
+    "claude-opus-5-6",
+    "claude-opus-5-5",
+    "claude-opus-4-8",
+    "claude-sonnet-5-5",
+    "claude-sonnet-5",
+    "claude-fable-5-2",
+    "claude-haiku-5-5"
+  ],
+  "payment": [
+    "alipay"
+  ],
+  "price_note": "预付按量计费，支付宝 1 元起充（¥1 = $1 站内额度），Claude-Kiro 分组 0.16×；实时价格见 https://lwylink.xyz/pricing 。",
+  "notes": "此条目描述 Anthropic Messages 兼容接口（/v1/messages），对应 Claude-Kiro 商业分组；网关同时提供其他协议分组。",
+  "added_at": "2026-12-22",
+  "verification": {
+    "status": "unverified"
+  }
+}
