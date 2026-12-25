@@ -1,0 +1,32 @@
+{
+  "id": "wopally",
+  "name": "Wopally",
+  "type": "commercial",
+  "family": "claude",
+  "website": "https://api.wopally.cn/",
+  "api_base": "https://api.wopally.cn",
+  "models_claimed": [
+    "claude-haiku-4-5",
+    "claude-opus-4-6",
+    "claude-opus-4-7",
+    "claude-opus-4-8",
+    "claude-opus-5",
+    "claude-opus-5-5",
+    "claude-opus-5-6",
+    "claude-fable-5",
+    "claude-fable-5-1",
+    "claude-fable-5-2"
+  ],
+  "payment": [
+    "other"
+  ],
+  "price_note": "公开模型广场免登录可查：Claude-Kiro 0.1x/0.45x，Claude-Max 0.92x（Messages 缓存），Claude-ccmax 1.12x；纯按量计费小额起充",
+  "notes": "同时提供 GPT、Gemini 4、Grok、DeepSeek 与 AI 生图共 15 个公开分组 112 个模型入口，支持逐笔用量明细查询。",
+  "added_at": "2026-12-25",
+  "verification": {
+    "status": "unverified",
+    "last_verified_at": null,
+    "engine_version": null,
+    "report_url": null
+  }
+}
